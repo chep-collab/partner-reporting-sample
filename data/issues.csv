@@ -1,0 +1,14 @@
+Partner,Location,Month,Indicator,Issue,Detail,Action taken
+Partner A,Lokichar,Oct-26,Women and girls with safe water access,Breakdown above total,"Women and girls with safe water access is 1,676 but the total reached is 1,457","Kept out of totals, confirm with partner"
+Partner B,Moyale,Sep-26,People with safe water access,Outlier,"Reported 12,510 against a monthly target of 1,260","Kept out of totals, confirm with partner"
+Partner C,Balambala,Oct-26,Hygiene kits distributed,Negative value,Reported -40,"Kept out of totals, confirm with partner"
+Partner C,Ijara,Nov-26,All,Not reported,"No report received, due 2026-12-10",Reminder to partner
+Partner C,Fafi,Sep-26,People with safe water access,Missing value,Field left blank,"Kept out of totals, ask partner"
+Partner A,Kakuma,Aug-26,All,Duplicate row,Identical row received twice,Second copy removed
+Partner A,Lokichar,Sep-26,All,Late report,"Sent 2026-10-24, due 2026-10-10",Accepted and flagged
+Partner B,Moyale,Oct-26,People with safe water access,Duplicate row,Identical submission received twice,Second copy removed
+Partner B,Laisamis,Oct-26,All,Late report,"Sent 2026-11-19, due 2026-11-10",Accepted and flagged
+Partner B,Laisamis,Sep-26,Households receiving cash,Duplicate row,Identical submission received twice,Second copy removed
+Partner C,Ijara,Oct-26,All,Late report,"Sent 2026-11-17, due 2026-11-10",Accepted and flagged
+Partner C,Ijara,Aug-26,People with safe water access,Text number fixed,"Value typed as ""1,131""",Converted to 1131
+Partner C,Fafi,Oct-26,People with safe water access,Text number fixed,"Value typed as ""1,021""",Converted to 1021
